@@ -38,3 +38,13 @@ footer{margin-top:auto}
 .record:nth-child(3) .sleeve{background:#7a3fa0}
 .record:nth-child(4) .sleeve{background:#1f6f8b}
 #disc{--label:#ff9ecb!important}
+.disc{background:
+ radial-gradient(circle,var(--label) 0 17%,#14162b 17.5% 18.5%,var(--label) 19% 20%,transparent 20.5%),
+ conic-gradient(from 20deg,transparent 0 8%,#fff2 13%,transparent 19% 58%,#fff2 63%,transparent 69%),
+ repeating-radial-gradient(circle,#101014 0 2px,#1b1b21 3px 4px);
+ box-shadow:0 12px 30px #0007,inset 0 0 0 6px #101014}
+.disc::before{content:"Generic";position:absolute;left:0;right:0;top:41%;text-align:center;font:400 .9rem Righteous,sans-serif;color:#14162b;width:auto;height:auto;background:none}
+.disc::after{inset:48.5%;box-shadow:0 0 0 2px #14162b}
+.sleeve{align-items:center;justify-content:center;text-align:center;text-wrap:balance}
+.shelf{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.sleeve{font-size:1rem;padding:.4rem;white-space:nowrap}
