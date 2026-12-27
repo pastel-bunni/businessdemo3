@@ -75,3 +75,11 @@ li:nth-child(5){animation-delay:.4s}li:nth-child(6){animation-delay:.5s}li:nth-c
 .sleeve:hover,button:hover,nav a:hover{translate:0 -4px}
 }
 body{overflow-x:hidden}
+.deck{animation:none;position:relative}
+#now{position:absolute;top:100%;left:0;right:0}
+.hero{margin-bottom:5rem}
+.hero h1{margin-bottom:0}
+@media(prefers-reduced-motion:no-preference){
+.disc{animation:spin 1.8s linear infinite paused,roll .9s ease-out backwards;animation-play-state:paused,running}
+.playing .disc{animation-play-state:running,running}
+}
