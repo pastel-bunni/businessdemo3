@@ -30,3 +30,5 @@ li b{width:7rem}
 ul{padding:0;list-style:none}
 footer{background:var(--ink);color:var(--paper)}
 @media(prefers-reduced-motion:reduce){.disc{animation:none}html{scroll-behavior:auto}}
+body{display:flex;flex-direction:column;min-height:100vh}
+footer{margin-top:auto}
