@@ -1,8 +1,9 @@
-:root{--teal:#12494f;--paper:#e6ecdf;--mustard:#f2b33d;--tomato:#d9452f;--ink:#1c1a17}
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=DM+Sans:wght@400;700&display=swap");
+:root{--teal:#1d2140;--paper:#f6f4fb;--mustard:#ff9ecb;--tomato:#c2256e;--ink:#14162b}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{font:17px/1.6 Karla,system-ui,sans-serif;background:var(--paper);color:var(--ink)}
-h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.1}
+body{font:17px/1.6 "DM Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+h1,h2{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;line-height:1.1}
 h2{font-size:2rem;margin-bottom:1rem}
 section,header,footer{padding:2.5rem max(1.2rem,calc((100% - 960px)/2))}
 nav{display:flex;gap:1.5rem;margin-bottom:2rem}
@@ -19,9 +20,9 @@ h1{font-size:clamp(2.8rem,8vw,5rem);color:var(--mustard);margin-bottom:1rem}
 @keyframes spin{to{transform:rotate(360deg)}}
 #now{text-align:center;margin-top:1rem;min-height:4.8em}
 .shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1.5rem}
-.sleeve{aspect-ratio:1;background:var(--c);display:flex;align-items:flex-end;padding:.8rem;font:1.4rem/1.15 Shrikhand,serif;color:#fff;text-shadow:0 1px 4px #0009;box-shadow:6px 6px 0 var(--ink)}
+.sleeve{aspect-ratio:1;background:var(--c);display:flex;align-items:flex-end;padding:.8rem;font:800 1.4rem/1.15 "Bricolage Grotesque",sans-serif;color:#fff;text-shadow:0 1px 4px #0009;box-shadow:6px 6px 0 var(--ink)}
 .record p{margin:.8rem 0 .4rem}
-button{font:700 1rem Karla,sans-serif;background:var(--ink);color:var(--paper);border:0;padding:.6rem 1.1rem;border-radius:99px;cursor:pointer}
+button{font:700 1rem "DM Sans",sans-serif;background:var(--ink);color:var(--paper);border:0;padding:.6rem 1.1rem;border-radius:99px;cursor:pointer}
 button:hover{background:var(--tomato)}
 :focus-visible{outline:3px solid var(--tomato);outline-offset:3px}
 #gigs{background:var(--mustard)}
@@ -32,3 +33,8 @@ footer{background:var(--ink);color:var(--paper)}
 @media(prefers-reduced-motion:reduce){.disc{animation:none}html{scroll-behavior:auto}}
 body{display:flex;flex-direction:column;min-height:100vh}
 footer{margin-top:auto}
+.record:nth-child(1) .sleeve{background:#c2256e}
+.record:nth-child(2) .sleeve{background:#4b4fc4}
+.record:nth-child(3) .sleeve{background:#7a3fa0}
+.record:nth-child(4) .sleeve{background:#1f6f8b}
+#disc{--label:#ff9ecb!important}
