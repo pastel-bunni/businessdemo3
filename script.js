@@ -1,8 +1,8 @@
 const records=[
- {t:"Fluffing a Duck",f:"track1.mp3",a:"Kevin MacLeod",p:"£18",c:"#d9452f"},
- {t:"Sneaky Snitch",f:"track2.mp3",a:"Kevin MacLeod",p:"£22",c:"#3b4a9c"},
- {t:"Monkeys Spinning Monkeys",f:"track3.mp3",a:"Kevin MacLeod",p:"£15",c:"#b06a0b"},
- {t:"Scheming Weasel",f:"track4.mp3",a:"Kevin MacLeod",p:"£20",c:"#3f7044"}
+ {t:"track1",f:"track1.mp3",a:"Kevin MacLeod",p:"£18",c:"#d9452f"},
+ {t:"track2",f:"track2.mp3",a:"Kevin MacLeod",p:"£22",c:"#3b4a9c"},
+ {t:"track3",f:"track3.mp3",a:"Kevin MacLeod",p:"£15",c:"#b06a0b"},
+ {t:"track4",f:"track4.mp3",a:"Kevin MacLeod",p:"£20",c:"#3f7044"}
 ];
 const shelf=document.getElementById("shelf"),deck=document.getElementById("deck"),
       disc=document.getElementById("disc"),now=document.getElementById("now");
