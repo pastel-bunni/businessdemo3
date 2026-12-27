@@ -50,3 +50,10 @@ footer{margin-top:auto}
 .sleeve{font-size:1rem;padding:.4rem;white-space:nowrap}
 .sleeve{font-size:2rem}
 .sleeve{align-items:flex-end;justify-content:flex-start;text-align:left;padding:.8rem}
+nav{gap:.6rem;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:700;padding:.4rem 1.1rem;border:2px solid var(--mustard);border-radius:99px}
+nav a:hover,nav a[aria-current]{background:var(--mustard);color:var(--ink)}
+#gigs{flex:1}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;padding-top:0}
+.cards div{border:2px solid var(--ink);box-shadow:6px 6px 0 var(--mustard);padding:1.2rem}
+.cards h2{font-size:1.4rem}
